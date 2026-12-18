@@ -51,7 +51,7 @@
 ## 3.3.0 - 2026-07-06
 
 - Fixed an error that could occur when triggering a webhook without a URL. ([#103](https://github.com/craftcms/webhooks/issues/103))
-- Fixed a [high-severity](https://github.com/craftcms/cms/security/policy#severity--remediation) SSRF vulnerability. ([GHSA-j6vc-h4j5-7chh](https://github.com/craftcms/webhooks/security/advisories/GHSA-j6vc-h4j5-7chh))
+- Fixed a [high-severity](https://github.com/craftcms/cms/security/policy#severity--remediation) SSRF vulnerability. (GHSA-j6vc-h4j5-7chh)
 
 ## 3.2.0 - 2026-02-12
 
@@ -59,7 +59,7 @@
 > Payload, header, webhook URL, and debounce key templates are now rendered in a sandboxed Twig environment, when `enableTwigSandbox` is enabled.
  
 - Webhooks now requires Craft 4.17+ or 5.9+.
-- Fixed a [high-severity](https://github.com/craftcms/cms/security/policy#severity--remediation) RCE vulnerability. ([GHSA-8wg7-wm29-2rvg](https://github.com/craftcms/webhooks/security/advisories/GHSA-8wg7-wm29-2rvg))
+- Fixed a [high-severity](https://github.com/craftcms/cms/security/policy#severity--remediation) RCE vulnerability. (GHSA-8wg7-wm29-2rvg)
 
 ## 3.1.1 - 2025-07-29
 
